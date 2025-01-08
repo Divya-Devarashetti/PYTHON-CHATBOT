@@ -26,7 +26,7 @@ txt.insert(END,"Bot:hai,welcome to this site\nlet us know your contact details\n
 def sending_mesz(event=None):
     usr_input = msg.get()
     msg.delete(0, tk.END)
-    txt.insert(END, f'you:{usr_input}'+'\n','usr')
+    txt.insert(END, f'\t\tyou:{usr_input}'+'\n','usr')
 
 b = Button(root, text="send", bg="brown", activebackground='grey',
               fg="black", font=('Arial'),command=sending_mesz,width=6,height=1) 
