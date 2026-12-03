@@ -1,5 +1,7 @@
 # Vennichat - Python Tkinter Chatbot GUI
 
+<img width="415" height="385" alt="Screenshot 2026-12-03 204405" src="https://github.com/user-attachments/assets/9809d3e6-8341-4a84-bca7-c45fb1c58e07" />
+
 ## Project Overview
 
 Vennichat is a simple desktop-based chatbot user interface developed using Python and Tkinter.
